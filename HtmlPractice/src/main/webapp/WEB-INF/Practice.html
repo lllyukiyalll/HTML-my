@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>私のホームページ</title>
+  
+  	　<!-- Latest compiled and minified CSS -->
+      <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css" integrity="sha384-BVYiiSIFeK1dGmJRAkycuHAHRg32OmUcww7on3RYdg4Va+PmSTsz/K68vbdEjh4u" crossorigin="anonymous">
+
+      <!-- Optional theme -->
+      <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap-theme.min.css" integrity="sha384-rHyoN1iRsVXV4nD0JutlnGaslCJuC7uwjduW9SVrLvRYooPp2bWYgmgJQIXwl/Sp" crossorigin="anonymous">
+
+  
+	  <link rel="stylesheet" href="style.css">
+	  
+	  <link rel="preconnect" href="https://fonts.googleapis.com">
+	  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Meie+Script&display=swap" rel="stylesheet">
+	    <style>
+	      
+	      header h1 {
+	        font-family: 'Pacifico', cursive;
+	        font-size: 3rem;
+	        color: #3a3a3a;
+	        letter-spacing: 2px;
+	      }
+		  #fixed-link {
+		     position: fixed;
+		     top: 120px;
+		     right: 20px;
+		     background-color:white;
+		     color: black;
+		     padding: 8px 12px;
+		     text-decoration: none;
+		     border-radius: 5px;
+		     font-size: 14px;
+		     z-index: 1000;
+		   }
+
+		   #fixed-link:hover {
+		     background-color: #286090;
+		   }
+	    </style>
+</head>
+<body>
+	<div class="container">
+  <header>
+    <h1>My profile</h1>
+    
+  </header>
+
+  <main>
+    <section id="about">
+      <h1>自己紹介</h1>
+	  <li>名前</li>
+	  <p>　　　平嶋 志弥</p>
+	  <li>生年月日</li>
+	  <p>
+	    <img src="download.png" alt="説明画像" style="float: right; margin: 0 10px 10px 0; width: 300px;">
+		　　　1998年08月03日　26歳　妻はいますが子はいません(*'▽')
+	  </p>
+	  <li>出身地</li>
+	  <p>　　　熊本県玉名市生まれ</p>
+	  <li>MBTI</li>
+	  <p>　　　ENTJ (指揮官)</p>
+	  <li>部活</li>
+	  <p>　　　水泳10年(小・中)　弓道3年(高)</p>
+	  <li>特技</li>
+	  <p>　　　水彩画、モールス信号</p>
+	  <li>好きな食べ物</li>
+	  <p>　　　寿司・肉・刺身</p>
+	  <li>嫌いな食べ物</li>
+	  <p>　　　レバー・ゴーヤ・アボカド・ゆで卵</p>
+	  
+	  <h2>職歴</h2>
+	  <p>　　　グループに入社、営業3か月・葬儀1年・ホテル２年を経験。</p>
+	  <p>　　　翌年、陸上自衛隊へ入隊し半年の新隊員教育後、飯塚駐屯地に配属</p>
+	  <p>　　　不動産会社に入社し営業1年経験</p>
+	  <p>　　　銀行のコールセンターを半年経験</p>
+	  
+	  
+    </section>
+	
+    <section id="contact">
+      <h2>お問い合わせ</h2>
+      <form>
+        <label>名前：<input type="text" name="name"></label><br>
+        <label>メッセージ：<textarea name="message"></textarea></label><br>
+        <button type="submit">送信</button>
+      </form>
+    </section>
+	<div id="clock">--:--:--</div>
+	
+	</div>
+  </main>
+
+  <footer>
+    <p>&copy; 2025/06/26 平嶋 志弥</p>
+  </footer>
+  
+	</div>
+	
+	<script>
+	  function updateTime() {
+	    const now = new Date();
+	    const formatted = now.toLocaleTimeString('ja-JP', {
+	      hour: '2-digit',
+	      minute: '2-digit',
+	      second: '2-digit'
+	    });
+	    document.getElementById('clock').textContent = formatted;
+	  }
+
+	  updateTime();
+	  setInterval(updateTime, 1000);
+	</script>
+	<a href="https://www.16personalities.com/ja/%E6%80%A7%E6%A0%BC%E8%A8%BA%E6%96%AD%E3%83%86%E3%82%B9%E3%83%88"
+	 target="_blank" id="fixed-link">▶  MBTI　診断</a>
+
+</body>
+</html>
